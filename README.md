@@ -1,0 +1,1 @@
+## Learning purpose programs in Go
